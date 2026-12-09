@@ -63,7 +63,7 @@ bindsym $mod+c                    exec google-chrome-beta
 bindsym $mod+e                    exec felt -e "$(/bin/ls -1td /home/mpillet/* | head -n 1)"
 bindsym $mod+BackSpace            exec ~/bin/pick-address
 bindsym $mod+w                    exec ~/bin/rofi-vault
-bindsym $mod+l                    exec ~/bin/rofi-dpi -modi emoji -show emoji
+bindsym $mod+l                    exec ~/bin/rofi-dpi -modi emoji -show emoji -emoji-mode copy
 bindsym $mod+r                    exec env XDG_DATA_DIRS="$HOME/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share" ~/bin/rofi-dpi -show drun
 
 bindsym $mod+h                    focus left
